@@ -2,7 +2,7 @@
 
 This is a guide for anyone who is interested in learning computer science through the free online class. The lectures and assignments are broken up so anyone can learn from it.
 
-# How To Get Started
+# How To Get Started (Just 15 minutes for you to get started)
 
 * All the course materials are online and free! 
 * Some of the software listed on the course page is not up to date, so if you have a newer computer, make sure you get newer version.

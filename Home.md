@@ -13,4 +13,7 @@ This is a guide for anyone who is interested in learning computer science throug
      3. Make your first repository.
      4. Fork and make contributions to the institute :smiley: 
      5. Be a part of our team. Send us a pull request :+1: 
+Follow the [instructions.](https://github.com/nitb/CSE-III-/wiki/Setup) properly.
 
+-----
+The initiative of this is to introduce people with open source technologies and help them to share and learn new things easily. Here you are a man of value and just learn for your excellence. Where you are away from crappy teachers and crappy shit called 'grades' (90's thing) lol. Feel free to express yourself :smiley: You are bright!

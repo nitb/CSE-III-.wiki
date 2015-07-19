@@ -1,9 +1,9 @@
 # For a Linux Platform:
 
 To install `git` on your Debian, simply hook up to your terminal and:
-     $ sudo apt-get install git-core
+`$ sudo apt-get install git-core`
 Or for you Arc-Linux, in your terminal type:
-     $ sudo pacman-S git-core
+`$ sudo pacman-S git-core`
 
 You can also manually install `git` by downloading the zip and running installation scripts. 
 
